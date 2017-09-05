@@ -1,0 +1,1 @@
+This is a 64-bit port of the xv6 teaching OS from MIT. The MIT version is the authoritative one, and they retain copyright, this is a fork we use at UIC for our class CS385 Operating Systems. 
